@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01 01:21",
+ "updated": "2026-12-01 16:24",
  "status": {
   "errors": [],
   "timedeal": 0,
   "debug": {
-   "count": "수집 212",
-   "pages": "p1:목록100/신규100 p2:목록100/신규97 p3:목록100/신규15 p4:목록100/신규0 p5:목록100/신규0 p6:목록100/신규0",
+   "count": "수집 214",
+   "pages": "p1:목록100/신규100 p2:목록100/신규97 p3:목록100/신규17 p4:목록100/신규0 p5:목록100/신규0 p6:목록100/신규0",
    "info": "totalCount=781,linkUrl=None,serviceLinkUrl=None,menuType=None,isB2BProduct=False",
-   "total_api": "{\"timestamp\":\"2026-12-01T01:21:39.3936094\",\"status\":200,\"message\":\"OK\",\"data\":{\"totalCount\":781}}",
+   "total_api": "{\"timestamp\":\"2026-12-01T16:23:53.3526132\",\"status\":200,\"message\":\"OK\",\"data\":{\"totalCount\":781}}",
    "fail_sample": "{\"modelId\": \"MD10499828\", \"sku\": \"16ZD90SU-G.AXF6K\", \"salesModelCode\": \"16ZD90SU-G\", \"salesSuffixCode\": \"AXF6K\", \"modelStatusCode\": \"NOT_FOR_SALE\", \"modelGubun\": \"1\", \"modelDisplayName\": \"LG 그램\", \"modelName\": \"16ZD90SU-GXF6K\", \"defaultCategoryId\": \"CT50000046\", \"defaultCategoryName\": \"노트북\", \"superCategoryId\": \"CT50000045\", \"categoryId\": \"CT50000046\", \"subCategoryId\": \"CT50000050\", \"superCategoryName\": \"PC/모니터\", \"categoryName\": \"노트북\", \"subCategoryName\": \"그램\", \"imageAlt\": null, \"noImageUrl\": \"/lg5-common/images/icons/noimage.svg\", \"largeImage\": null, \"mediumImageAddr\": \"/kr/images/notebook/md10499828/md10499828-350x350.jpg\", \"smallImageAddr\": \"/kr/images/notebook/md10499828/md10499828-280x280.jpg\", \"pointFlag\": \"N\", \"optGrpId\": null, \"modelUrlPath\": \"/notebook/16zd90su-gxf6k\", \"lgecomOnlyFla"
   },
-  "only": 212
+  "only": 214
  },
  "items": [
   {
@@ -275,19 +275,6 @@
   },
   {
    "name": "LG 트롬 오브제컬렉션 건조기",
-   "url": "https://www.lge.co.kr/dryers/rg20kn",
-   "img": "https://www.lge.co.kr/kr/images/dryers/md10373835/md10373835-350x350.jpg",
-   "price": 1305000,
-   "cat": "건조기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "RG20KN.AKOR",
-   "sub": "20kg",
-   "subn": 20
-  },
-  {
-   "name": "LG 트롬 오브제컬렉션 건조기",
    "url": "https://www.lge.co.kr/dryers/rg20vn",
    "img": "https://www.lge.co.kr/kr/images/dryers/md10373836/md10373836-350x350.jpg",
    "price": 1330000,
@@ -301,9 +288,22 @@
   },
   {
    "name": "LG 트롬 오브제컬렉션 건조기",
+   "url": "https://www.lge.co.kr/dryers/rg20kn",
+   "img": "https://www.lge.co.kr/kr/images/dryers/md10373835/md10373835-350x350.jpg",
+   "price": 1350000,
+   "cat": "건조기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "RG20KN.AKOR",
+   "sub": "20kg",
+   "subn": 20
+  },
+  {
+   "name": "LG 트롬 오브제컬렉션 건조기",
    "url": "https://www.lge.co.kr/dryers/rd20kntr",
    "img": "https://www.lge.co.kr/kr/images/dryers/md09914828/md09914828-350x350.jpg",
-   "price": 1370000,
+   "price": 1420000,
    "cat": "건조기",
    "tags": [
     "닷컴ONLY"
@@ -316,7 +316,7 @@
    "name": "LG 트롬 오브제컬렉션 건조기",
    "url": "https://www.lge.co.kr/dryers/rd21eser",
    "img": "https://www.lge.co.kr/kr/images/dryers/md09843832/md09843832-350x350.jpg",
-   "price": 1790000,
+   "price": 1840000,
    "cat": "건조기",
    "tags": [
     "닷컴ONLY"
@@ -326,10 +326,23 @@
    "subn": 21
   },
   {
+   "name": "LG 트롬 오브제컬렉션 건조기",
+   "url": "https://www.lge.co.kr/dryers/rd22gsr",
+   "img": "https://www.lge.co.kr/kr/images/dryers/md10295857/md10295857-350x350.jpg",
+   "price": 2080000,
+   "cat": "건조기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "RD22GSR.AKOR",
+   "sub": "22kg",
+   "subn": 22
+  },
+  {
    "name": "LG 퓨리케어 360˚ 공기청정기 Hit",
    "url": "https://www.lge.co.kr/air-purifier/as156hwwl",
    "img": "https://www.lge.co.kr/kr/images/air-purifier/md10745834/md10745834-350x350.jpg",
-   "price": 529000,
+   "price": 338000,
    "cat": "공기청정기",
    "tags": [
     "닷컴ONLY"
@@ -342,7 +355,7 @@
    "name": "LG 퓨리케어 360˚ 공기청정기 Hit",
    "url": "https://www.lge.co.kr/air-purifier/as186hwwl",
    "img": "https://www.lge.co.kr/kr/images/air-purifier/md10745833/md10745833-350x350.jpg",
-   "price": 679000,
+   "price": 368000,
    "cat": "공기청정기",
    "tags": [
     "닷컴ONLY"
@@ -355,7 +368,7 @@
    "name": "LG 퓨리케어 AI 360˚ 공기청정기 플러스",
    "url": "https://www.lge.co.kr/air-purifier/as305dwwl",
    "img": "https://www.lge.co.kr/kr/images/air-purifier/md10526830/md10526830-350x350.jpg",
-   "price": 1319000,
+   "price": 799000,
    "cat": "공기청정기",
    "tags": [
     "닷컴ONLY"
@@ -368,7 +381,7 @@
    "name": "LG 퓨리케어 AI 360˚ 공기청정기 플러스 + 무빙휠 세트",
    "url": "https://www.lge.co.kr/air-purifier/as305dwwlm-akor2",
    "img": "https://www.lge.co.kr/kr/images/air-purifier/md10772832/md10772832-350x350.jpg",
-   "price": 1388000,
+   "price": 819000,
    "cat": "공기청정기",
    "tags": [
     "닷컴ONLY"
@@ -378,23 +391,10 @@
    "subn": 0
   },
   {
-   "name": "LG 퓨리케어 AI 오브제컬렉션 360˚ 공기청정기 M5",
-   "url": "https://www.lge.co.kr/air-purifier/as356nsll",
-   "img": "https://www.lge.co.kr/kr/images/air-purifier/md10752827/md10752827-350x350.jpg",
-   "price": 1890000,
-   "cat": "공기청정기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "AS356NSLL.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
    "name": "LG 퓨리케어 AI 오브제컬렉션 360˚ 공기청정기 M5 + 무빙휠 세트",
    "url": "https://www.lge.co.kr/air-purifier/as356nsllm",
    "img": "https://www.lge.co.kr/kr/images/air-purifier/md10762836/md10762836-350x350.jpg",
-   "price": 1949000,
+   "price": 1470000,
    "cat": "공기청정기",
    "tags": [
     "닷컴ONLY"
@@ -404,10 +404,23 @@
    "subn": 0
   },
   {
+   "name": "LG 퓨리케어 AI 오브제컬렉션 360˚ 공기청정기 M5",
+   "url": "https://www.lge.co.kr/air-purifier/as356nsll",
+   "img": "https://www.lge.co.kr/kr/images/air-purifier/md10752827/md10752827-350x350.jpg",
+   "price": 1490000,
+   "cat": "공기청정기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "AS356NSLL.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
    "name": "광파오븐/전자레인지",
    "url": "https://www.lge.co.kr/microwaves-and-ovens/mw20gdn",
    "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10101826/md10101826-350x350.jpg",
-   "price": 129000,
+   "price": 134000,
    "cat": "광파오븐/전자레인지",
    "tags": [
     "닷컴ONLY"
@@ -511,7 +524,7 @@
    "name": "LG 트롬 오브제컬렉션 워시타워 컴팩트",
    "url": "https://www.lge.co.kr/all-in-one-laundry/w1310wan",
    "img": "https://www.lge.co.kr/kr/images/wash-tower/md09465826/md09465826-350x350.jpg",
-   "price": 2180000,
+   "price": 2230000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
@@ -524,7 +537,7 @@
    "name": "LG 트롬 오브제컬렉션 워시타워 컴팩트",
    "url": "https://www.lge.co.kr/all-in-one-laundry/w1310egn",
    "img": "https://www.lge.co.kr/kr/images/wash-tower/md09387826/md09387826-350x350.jpg",
-   "price": 2350000,
+   "price": 2430000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
@@ -550,7 +563,7 @@
    "name": "LG 트롬 오브제컬렉션 워시타워",
    "url": "https://www.lge.co.kr/all-in-one-laundry/w2520wznm-akor3",
    "img": "https://www.lge.co.kr/kr/images/wash-tower/md09916826/md09916826-350x350.jpg",
-   "price": 2950000,
+   "price": 3070000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
@@ -561,9 +574,22 @@
   },
   {
    "name": "LG 트롬 오브제컬렉션 워시타워",
+   "url": "https://www.lge.co.kr/all-in-one-laundry/wl2521egnr",
+   "img": "https://www.lge.co.kr/kr/images/wash-tower/md09942862/md09942862-350x350.jpg",
+   "price": 3130000,
+   "cat": "기타",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "WL2521EGNR.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 트롬 오브제컬렉션 워시타워",
    "url": "https://www.lge.co.kr/all-in-one-laundry/w2320vanqr",
    "img": "https://www.lge.co.kr/kr/images/wash-tower/md09765845/md09765845-350x350.jpg",
-   "price": 3020000,
+   "price": 3140000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
@@ -582,6 +608,19 @@
     "닷컴ONLY"
    ],
    "model": "FH11EAX.CKOR1",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 트롬 오브제컬렉션 워시타워",
+   "url": "https://www.lge.co.kr/all-in-one-laundry/w2420egzr-akor1",
+   "img": "https://www.lge.co.kr/kr/images/wash-tower/md09159852/md09159852-350x350.jpg",
+   "price": 3210000,
+   "cat": "기타",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "W2420EGZR.AKOR1",
    "sub": "",
    "subn": 0
   },
@@ -615,38 +654,12 @@
    "name": "LG 트롬 오브제컬렉션 워시콤보",
    "url": "https://www.lge.co.kr/all-in-one-laundry/fh25ka",
    "img": "https://www.lge.co.kr/kr/images/wash-combo/md10335844/md10335844-350x350.jpg",
-   "price": 3330000,
+   "price": 3410000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "FH25KA.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 트롬 오브제컬렉션 워시타워",
-   "url": "https://www.lge.co.kr/all-in-one-laundry/wl2521egnr",
-   "img": "https://www.lge.co.kr/kr/images/wash-tower/md09942862/md09942862-350x350.jpg",
-   "price": 3420000,
-   "cat": "기타",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "WL2521EGNR.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 트롬 오브제컬렉션 워시타워",
-   "url": "https://www.lge.co.kr/all-in-one-laundry/w2420egzr-akor1",
-   "img": "https://www.lge.co.kr/kr/images/wash-tower/md09159852/md09159852-350x350.jpg",
-   "price": 3430000,
-   "cat": "기타",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "W2420EGZR.AKOR1",
    "sub": "",
    "subn": 0
   },
@@ -680,7 +693,7 @@
    "name": "LG 트롬 오브제컬렉션 워시콤보 + 미니워시",
    "url": "https://www.lge.co.kr/all-in-one-laundry/fh25kax-ckor",
    "img": "https://www.lge.co.kr/kr/images/wash-combo/md10491829/md10491829-350x350.jpg",
-   "price": 3780000,
+   "price": 3880000,
    "cat": "기타",
    "tags": [
     "닷컴ONLY"
@@ -784,7 +797,7 @@
    "name": "LG 디오스 김치톡톡",
    "url": "https://www.lge.co.kr/kimchi-refrigerators/k220s111",
    "img": "https://www.lge.co.kr/kr/images/kimchi-refrigerators/md10675836/md10675836-350x350.jpg",
-   "price": 860000,
+   "price": 880000,
    "cat": "김치냉장고",
    "tags": [
     "닷컴ONLY"
@@ -820,19 +833,6 @@
    "subn": 327
   },
   {
-   "name": "LG 디오스 AI 오브제컬렉션 김치톡톡 Fit & Max",
-   "url": "https://www.lge.co.kr/kimchi-refrigerators/z386mee221",
-   "img": "https://www.lge.co.kr/kr/images/kimchi-refrigerators/md10792843/md10792843-350x350.jpg",
-   "price": 1950000,
-   "cat": "김치냉장고",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "Z386MEE221.AKOR",
-   "sub": "300L대",
-   "subn": 386
-  },
-  {
    "name": "LG 디오스 AI 오브제컬렉션 김치톡톡",
    "url": "https://www.lge.co.kr/kimchi-refrigerators/z490mpsf11",
    "img": "https://www.lge.co.kr/kr/images/kimchi-refrigerators/md10743826/md10743826-350x350.jpg",
@@ -844,6 +844,19 @@
    "model": "Z490MPSF11.AKOR",
    "sub": "400L대",
    "subn": 491
+  },
+  {
+   "name": "LG 디오스 AI 오브제컬렉션 김치톡톡 Fit & Max",
+   "url": "https://www.lge.co.kr/kimchi-refrigerators/z386mee221",
+   "img": "https://www.lge.co.kr/kr/images/kimchi-refrigerators/md10792843/md10792843-350x350.jpg",
+   "price": 2090000,
+   "cat": "김치냉장고",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "Z386MEE221.AKOR",
+   "sub": "300L대",
+   "subn": 386
   },
   {
    "name": "LG 디오스 오브제컬렉션 김치톡톡 Fit & Max ",
@@ -1083,7 +1096,7 @@
    "name": "LG DIOS 냉장고 (양문형)",
    "url": "https://www.lge.co.kr/refrigerators/s836mds002",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10873826/md10873826-350x350.jpg",
-   "price": 1310000,
+   "price": 1360000,
    "cat": "냉장고",
    "tags": [
     "닷컴ONLY"
@@ -1145,19 +1158,6 @@
    "subn": 832
   },
   {
-   "name": "LG 디오스 AI 오브제컬렉션 냉장고 (양문형, 매직스페이스)",
-   "url": "https://www.lge.co.kr/refrigerators/s834mee111",
-   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10635830/md10635830-350x350.jpg",
-   "price": 1780000,
-   "cat": "냉장고",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "S834MEE111.CKOR",
-   "sub": "800L대",
-   "subn": 832
-  },
-  {
    "name": "LG 디오스 AI 오브제컬렉션 냉장고 (양문형)",
    "url": "https://www.lge.co.kr/refrigerators/s834mte011",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10635834/md10635834-350x350.jpg",
@@ -1180,6 +1180,19 @@
     "닷컴ONLY"
    ],
    "model": "S836MEE122.CKOR",
+   "sub": "800L대",
+   "subn": 832
+  },
+  {
+   "name": "LG 디오스 AI 오브제컬렉션 냉장고 (양문형, 매직스페이스)",
+   "url": "https://www.lge.co.kr/refrigerators/s834mee111",
+   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10635830/md10635830-350x350.jpg",
+   "price": 1890000,
+   "cat": "냉장고",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "S834MEE111.CKOR",
    "sub": "800L대",
    "subn": 832
   },
@@ -1239,7 +1252,7 @@
    "name": "LG 디오스 AI 오브제컬렉션 냉장고 (매직스페이스)",
    "url": "https://www.lge.co.kr/refrigerators/t876mee1h1",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10758826/md10758826-350x350.jpg",
-   "price": 2490000,
+   "price": 2480000,
    "cat": "냉장고",
    "tags": [
     "닷컴ONLY"
@@ -1247,19 +1260,6 @@
    "model": "T876MEE1H1.CKOR",
    "sub": "800L대",
    "subn": 870
-  },
-  {
-   "name": "LG 디오스 AI 오브제컬렉션 냉장고 Fit & Max",
-   "url": "https://www.lge.co.kr/refrigerators/m616mqq0m1",
-   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10635855/md10635855-350x350.jpg",
-   "price": 2490000,
-   "cat": "냉장고",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "M616MQQ0M1.AKOR",
-   "sub": "600L대",
-   "subn": 609
   },
   {
    "name": "LG 디오스 AI 오브제컬렉션 STEM 베이직 냉장고",
@@ -1275,6 +1275,45 @@
    "subn": 860
   },
   {
+   "name": "LG 디오스 AI 오브제컬렉션 냉장고 Fit & Max",
+   "url": "https://www.lge.co.kr/refrigerators/m616mqq0m1",
+   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10635855/md10635855-350x350.jpg",
+   "price": 2490000,
+   "cat": "냉장고",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "M616MQQ0M1.AKOR",
+   "sub": "600L대",
+   "subn": 609
+  },
+  {
+   "name": "LG 디오스 AI 오브제컬렉션 냉장고 (노크온 매직스페이스)",
+   "url": "https://www.lge.co.kr/refrigerators/t876mee412",
+   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10681849/md10681849-350x350.jpg",
+   "price": 2600000,
+   "cat": "냉장고",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "T876MEE412.CKOR",
+   "sub": "800L대",
+   "subn": 865
+  },
+  {
+   "name": "LG 디오스 AI 오브제컬렉션 냉장고",
+   "url": "https://www.lge.co.kr/refrigerators/h876gbb011",
+   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10681841/md10681841-350x350.jpg",
+   "price": 2790000,
+   "cat": "냉장고",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "H876GBB011.CKOR",
+   "sub": "800L대",
+   "subn": 870
+  },
+  {
    "name": "LG 디오스 AI 오브제컬렉션 STEM 베이직 냉장고 (매직스페이스)",
    "url": "https://www.lge.co.kr/refrigerators/t876mee141",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10681846/md10681846-350x350.jpg",
@@ -1288,23 +1327,10 @@
    "subn": 860
   },
   {
-   "name": "LG 디오스 AI 오브제컬렉션 냉장고 (노크온 매직스페이스)",
-   "url": "https://www.lge.co.kr/refrigerators/t876mee412",
-   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10681849/md10681849-350x350.jpg",
-   "price": 3000000,
-   "cat": "냉장고",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "T876MEE412.CKOR",
-   "sub": "800L대",
-   "subn": 865
-  },
-  {
    "name": "LG 디오스 AI 오브제컬렉션 냉장고 Fit & Max",
    "url": "https://www.lge.co.kr/refrigerators/g646mee021",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10780856/md10780856-350x350.jpg",
-   "price": 3030000,
+   "price": 3150000,
    "cat": "냉장고",
    "tags": [
     "닷컴ONLY"
@@ -1327,23 +1353,10 @@
    "subn": 628
   },
   {
-   "name": "LG 디오스 AI 오브제컬렉션 냉장고",
-   "url": "https://www.lge.co.kr/refrigerators/h876gbb011",
-   "img": "https://www.lge.co.kr/kr/images/refrigerators/md10681841/md10681841-350x350.jpg",
-   "price": 3200000,
-   "cat": "냉장고",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "H876GBB011.CKOR",
-   "sub": "800L대",
-   "subn": 870
-  },
-  {
    "name": "LG 디오스 AI 오브제컬렉션 냉장고 Fit & Max",
    "url": "https://www.lge.co.kr/refrigerators/g646gbb021",
    "img": "https://www.lge.co.kr/kr/images/refrigerators/md10780855/md10780855-350x350.jpg",
-   "price": 3250000,
+   "price": 3350000,
    "cat": "냉장고",
    "tags": [
     "닷컴ONLY"
@@ -1432,19 +1445,6 @@
   },
   {
    "name": "LG 그램북 AI 2026, Copilot+ PC",
-   "url": "https://www.lge.co.kr/notebook/16u55u-gsowk",
-   "img": "https://www.lge.co.kr/kr/images/notebook/md10770858/md10770858-350x350.jpg",
-   "price": 1740000,
-   "cat": "노트북",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "16U55U-G.ASOWK",
-   "sub": "16인치",
-   "subn": 16
-  },
-  {
-   "name": "LG 그램북 AI 2026, Copilot+ PC",
    "url": "https://www.lge.co.kr/notebook/16u55u-gsobk",
    "img": "https://www.lge.co.kr/kr/images/notebook/md10934827/md10934827-350x350.jpg",
    "price": 1740000,
@@ -1453,6 +1453,19 @@
     "닷컴ONLY"
    ],
    "model": "16U55U-G.ASOBK",
+   "sub": "16인치",
+   "subn": 16
+  },
+  {
+   "name": "LG 그램북 AI 2026, Copilot+ PC",
+   "url": "https://www.lge.co.kr/notebook/16u55u-gsowk",
+   "img": "https://www.lge.co.kr/kr/images/notebook/md10770858/md10770858-350x350.jpg",
+   "price": 1740000,
+   "cat": "노트북",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "16U55U-G.ASOWK",
    "sub": "16인치",
    "subn": 16
   },
@@ -1887,19 +1900,6 @@
   },
   {
    "name": "LG 통돌이 세탁기",
-   "url": "https://www.lge.co.kr/washing-machines/tr16dv6",
-   "img": "https://www.lge.co.kr/kr/images/washing-machines/md10578832/md10578832-350x350.jpg",
-   "price": 520000,
-   "cat": "세탁기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "TR16DV6.AKOR",
-   "sub": "16kg",
-   "subn": 16
-  },
-  {
-   "name": "LG 통돌이 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/tr15dv5",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10481827/md10481827-350x350.jpg",
    "price": 520000,
@@ -1913,9 +1913,22 @@
   },
   {
    "name": "LG 통돌이 세탁기",
+   "url": "https://www.lge.co.kr/washing-machines/tr16dv6",
+   "img": "https://www.lge.co.kr/kr/images/washing-machines/md10578832/md10578832-350x350.jpg",
+   "price": 540000,
+   "cat": "세탁기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "TR16DV6.AKOR",
+   "sub": "16kg",
+   "subn": 16
+  },
+  {
+   "name": "LG 통돌이 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/t23px9",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md09743826/md09743826-350x350.jpg",
-   "price": 940000,
+   "price": 970000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1925,10 +1938,23 @@
    "subn": 23
   },
   {
+   "name": "LG 통돌이 세탁기",
+   "url": "https://www.lge.co.kr/washing-machines/t25px9",
+   "img": "https://www.lge.co.kr/kr/images/washing-machines/md10010829/md10010829-350x350.jpg",
+   "price": 1000000,
+   "cat": "세탁기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "T25PX9.AKOR",
+   "sub": "25kg",
+   "subn": 25
+  },
+  {
    "name": "LG 트롬 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/f19wdlpr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md09786827/md09786827-350x350.jpg",
-   "price": 1010000,
+   "price": 1040000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1941,7 +1967,7 @@
    "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fg21wnr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10412832/md10412832-350x350.jpg",
-   "price": 1120000,
+   "price": 1160000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1954,7 +1980,7 @@
    "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fg19enr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10412834/md10412834-350x350.jpg",
-   "price": 1160000,
+   "price": 1200000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1965,9 +1991,22 @@
   },
   {
    "name": "LG 트롬 오브제컬렉션 세탁기",
+   "url": "https://www.lge.co.kr/washing-machines/fx23vnr",
+   "img": "https://www.lge.co.kr/kr/images/washing-machines/md10596834/md10596834-350x350.jpg",
+   "price": 1350000,
+   "cat": "세탁기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "FX23VNR.AKOR2",
+   "sub": "23kg",
+   "subn": 23
+  },
+  {
+   "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fx24kntr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10596838/md10596838-350x350.jpg",
-   "price": 1330000,
+   "price": 1380000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1980,7 +2019,7 @@
    "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fx24wnr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10596840/md10596840-350x350.jpg",
-   "price": 1350000,
+   "price": 1400000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -1993,7 +2032,7 @@
    "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fg21vnr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10412831/md10412831-350x350.jpg",
-   "price": 1370000,
+   "price": 1410000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -2006,7 +2045,7 @@
    "name": "LG 트롬 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/f24wdlpr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md09767828/md09767828-350x350.jpg",
-   "price": 1380000,
+   "price": 1420000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -2017,22 +2056,9 @@
   },
   {
    "name": "LG 트롬 오브제컬렉션 세탁기",
-   "url": "https://www.lge.co.kr/washing-machines/fx23vnr",
-   "img": "https://www.lge.co.kr/kr/images/washing-machines/md10596834/md10596834-350x350.jpg",
-   "price": 1380000,
-   "cat": "세탁기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "FX23VNR.AKOR2",
-   "sub": "23kg",
-   "subn": 23
-  },
-  {
-   "name": "LG 트롬 오브제컬렉션 세탁기",
    "url": "https://www.lge.co.kr/washing-machines/fx25wsqr",
    "img": "https://www.lge.co.kr/kr/images/washing-machines/md10596842/md10596842-350x350.jpg",
-   "price": 1640000,
+   "price": 1680000,
    "cat": "세탁기",
    "tags": [
     "닷컴ONLY"
@@ -2045,12 +2071,25 @@
    "name": "LG 스타일러 오브제컬렉션 3벌 (2026 NEW)",
    "url": "https://www.lge.co.kr/lg-styler/sc3gbe52",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10680836/md10680836-350x350.jpg",
-   "price": 1350000,
+   "price": 1240000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "SC3GBE52.BKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 스타일러 오브제컬렉션 3벌 (2026 NEW)",
+   "url": "https://www.lge.co.kr/lg-styler/sc3gne52",
+   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10680834/md10680834-350x350.jpg",
+   "price": 1340000,
+   "cat": "스타일러",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "SC3GNE52.BKOR",
    "sub": "",
    "subn": 0
   },
@@ -2071,7 +2110,7 @@
    "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
    "url": "https://www.lge.co.kr/lg-styler/sc5msr42s",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754834/md10754834-350x350.jpg",
-   "price": 1450000,
+   "price": 1400000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
@@ -2084,7 +2123,7 @@
    "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
    "url": "https://www.lge.co.kr/lg-styler/sc5mrr42s",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754844/md10754844-350x350.jpg",
-   "price": 1450000,
+   "price": 1440000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
@@ -2094,49 +2133,10 @@
    "subn": 0
   },
   {
-   "name": "LG 스타일러 오브제컬렉션 3벌 (2026 NEW)",
-   "url": "https://www.lge.co.kr/lg-styler/sc3gne52",
-   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10680834/md10680834-350x350.jpg",
-   "price": 1590000,
-   "cat": "스타일러",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "SC3GNE52.BKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
-   "url": "https://www.lge.co.kr/lg-styler/sc5mbr42cs",
-   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754841/md10754841-350x350.jpg",
-   "price": 1690000,
-   "cat": "스타일러",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "SC5MBR42CS.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
-   "url": "https://www.lge.co.kr/lg-styler/sc5gmr52cs",
-   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754842/md10754842-350x350.jpg",
-   "price": 1750000,
-   "cat": "스타일러",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "SC5GMR52CS.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
    "name": "LG 스타일러 오브제컬렉션 (NEW)",
    "url": "https://www.lge.co.kr/lg-styler/sc5mbr62b",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10724835/md10724835-350x350.jpg",
-   "price": 1750000,
+   "price": 1690000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
@@ -2149,12 +2149,38 @@
    "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
    "url": "https://www.lge.co.kr/lg-styler/sc5mrr62s",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10863834/md10863834-350x350.jpg",
-   "price": 1790000,
+   "price": 1690000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "SC5MRR62S.BKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
+   "url": "https://www.lge.co.kr/lg-styler/sc5mbr42cs",
+   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754841/md10754841-350x350.jpg",
+   "price": 1750000,
+   "cat": "스타일러",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "SC5MBR42CS.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW)",
+   "url": "https://www.lge.co.kr/lg-styler/sc5gmr52cs",
+   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10754842/md10754842-350x350.jpg",
+   "price": 1770000,
+   "cat": "스타일러",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "SC5GMR52CS.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2185,6 +2211,19 @@
    "subn": 0
   },
   {
+   "name": "LG 스타일러 오브제컬렉션 (NEW) + 스티머",
+   "url": "https://www.lge.co.kr/lg-styler/sc5msr82a",
+   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10544839/md10544839-350x350.jpg",
+   "price": 1960000,
+   "cat": "스타일러",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "SC5MSR82A.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
    "name": "LG 스타일러 오브제컬렉션 (ALL NEW) + 스티머",
    "url": "https://www.lge.co.kr/lg-styler/sc5gmr80h",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10217826/md10217826-350x350.jpg",
@@ -2198,41 +2237,15 @@
    "subn": 0
   },
   {
-   "name": "LG 스타일러 오브제컬렉션 (NEW) + 스티머",
-   "url": "https://www.lge.co.kr/lg-styler/sc5msr82a",
-   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10544839/md10544839-350x350.jpg",
-   "price": 2120000,
-   "cat": "스타일러",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "SC5MSR82A.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
    "name": "LG 스타일러 AI 오브제컬렉션 (2026 NEW) + 스티머",
    "url": "https://www.lge.co.kr/lg-styler/sc5mbr82s",
    "img": "https://www.lge.co.kr/kr/images/lg-styler/md10858830/md10858830-350x350.jpg",
-   "price": 2150000,
+   "price": 2130000,
    "cat": "스타일러",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "SC5MBR82S.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 스타일러 오브제컬렉션 (NEW) + 스티머",
-   "url": "https://www.lge.co.kr/lg-styler/sc5gmr80a",
-   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10544833/md10544833-350x350.jpg",
-   "price": 2190000,
-   "cat": "스타일러",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "SC5GMR80A.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2246,6 +2259,19 @@
     "닷컴ONLY"
    ],
    "model": "SC5MSR72S.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 스타일러 오브제컬렉션 (NEW) + 스티머",
+   "url": "https://www.lge.co.kr/lg-styler/sc5gmr80a",
+   "img": "https://www.lge.co.kr/kr/images/lg-styler/md10544833/md10544833-350x350.jpg",
+   "price": 2340000,
+   "cat": "스타일러",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "SC5GMR80A.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2279,12 +2305,38 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/12인용)",
    "url": "https://www.lge.co.kr/dishwashers/due4bgl1e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10804836/md10804836-350x350.jpg",
-   "price": 1130000,
+   "price": 930000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "DUE4BGL1E.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
+   "url": "https://www.lge.co.kr/dishwashers/due6bgl2e",
+   "img": "https://www.lge.co.kr/kr/images/dishwashers/md10492836/md10492836-350x350.jpg",
+   "price": 1380000,
+   "cat": "식기세척기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "DUE6BGL2E.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
+   "url": "https://www.lge.co.kr/dishwashers/due6ewl2e",
+   "img": "https://www.lge.co.kr/kr/images/dishwashers/md10539831/md10539831-350x350.jpg",
+   "price": 1380000,
+   "cat": "식기세척기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "DUE6EWL2E.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2302,32 +2354,6 @@
    "subn": 0
   },
   {
-   "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
-   "url": "https://www.lge.co.kr/dishwashers/due6bgl2e",
-   "img": "https://www.lge.co.kr/kr/images/dishwashers/md10492836/md10492836-350x350.jpg",
-   "price": 1640000,
-   "cat": "식기세척기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "DUE6BGL2E.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
-   "url": "https://www.lge.co.kr/dishwashers/due6ewl2e",
-   "img": "https://www.lge.co.kr/kr/images/dishwashers/md10539831/md10539831-350x350.jpg",
-   "price": 1640000,
-   "cat": "식기세척기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "DUE6EWL2E.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
    "name": "LG 휘센 오브제컬렉션 쿨 에어컨 2in1 (1시리즈) ",
    "url": "https://www.lge.co.kr/air-conditioners/fq17fc1ex2",
    "img": "https://www.lge.co.kr/kr/images/air-conditioners/md10580835/md10580835-350x350.jpg",
@@ -2341,15 +2367,15 @@
    "subn": 0
   },
   {
-   "name": "LG 휘센 AI 오브제컬렉션 뷰II 에어컨 2in1 (1시리즈)<sup>매립배관형</sup>",
-   "url": "https://www.lge.co.kr/air-conditioners/fq17fu1ed2m",
-   "img": "https://www.lge.co.kr/kr/images/air-conditioners/md10558840/md10558840-350x350.jpg",
+   "name": "LG 휘센 AI 오브제컬렉션 뷰II 에어컨 2in1 (1시리즈)",
+   "url": "https://www.lge.co.kr/air-conditioners/fq17fu1ed2",
+   "img": "https://www.lge.co.kr/kr/images/air-conditioners/md10558830/md10558830-350x350.jpg",
    "price": 2050000,
    "cat": "에어컨",
    "tags": [
     "닷컴ONLY"
    ],
-   "model": "FQ17FU1ED2M.AKOR",
+   "model": "FQ17FU1ED2.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2500,12 +2526,25 @@
    "name": "LG 디오스 오브제컬렉션 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bei3qkbloe",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10372830/md10372830-350x350.jpg",
-   "price": 1144000,
+   "price": 1022000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
    ],
    "model": "BEI3QKBLOE.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 디오스 인덕션",
+   "url": "https://www.lge.co.kr/electric-ranges/bei3asmloe",
+   "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10596844/md10596844-350x350.jpg",
+   "price": 1154000,
+   "cat": "전기레인지",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "BEI3ASMLOE.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2524,22 +2563,9 @@
   },
   {
    "name": "LG 디오스 인덕션",
-   "url": "https://www.lge.co.kr/electric-ranges/bei3asmloe",
-   "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10596844/md10596844-350x350.jpg",
-   "price": 1381000,
-   "cat": "전기레인지",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "BEI3ASMLOE.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 디오스 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bei3ambloe",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10372843/md10372843-350x350.jpg",
-   "price": 1442000,
+   "price": 1259000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
@@ -2552,7 +2578,7 @@
    "name": "LG 디오스 오브제컬렉션 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bef3anhloe",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10524829/md10524829-350x350.jpg",
-   "price": 1488000,
+   "price": 1299000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
@@ -2680,27 +2706,14 @@
   },
   {
    "name": "LG 퓨리케어 오브제컬렉션 냉동얼음정수기",
-   "url": "https://www.lge.co.kr/water-purifiers/wd721rh",
-   "img": "https://www.lge.co.kr/kr/images/water-purifiers/md10545831/md10545831-350x350.jpg",
+   "url": "https://www.lge.co.kr/water-purifiers/wd721re",
+   "img": "https://www.lge.co.kr/kr/images/water-purifiers/md10597923/md10597923-350x350.jpg",
    "price": 2853000,
    "cat": "정수기",
    "tags": [
     "닷컴ONLY"
    ],
-   "model": "WD721RH.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 휘센 오브제컬렉션 제습기 + 건조케이스",
-   "url": "https://www.lge.co.kr/dehumidifiers/dq134mwecs",
-   "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10597897/md10597897-350x350.jpg",
-   "price": 548000,
-   "cat": "제습기",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "DQ134MWECS.AKOR",
+   "model": "WD721RE.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2708,7 +2721,7 @@
    "name": "LG 휘센 오브제컬렉션 제습기",
    "url": "https://www.lge.co.kr/dehumidifiers/dq154mwga-akor",
    "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10401829/md10401829-350x350.jpg",
-   "price": 609000,
+   "price": 461000,
    "cat": "제습기",
    "tags": [
     "닷컴ONLY"
@@ -2719,14 +2732,14 @@
   },
   {
    "name": "LG 휘센 오브제컬렉션 제습기 + 건조케이스",
-   "url": "https://www.lge.co.kr/dehumidifiers/dq154mwgas",
-   "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10597895/md10597895-350x350.jpg",
-   "price": 708000,
+   "url": "https://www.lge.co.kr/dehumidifiers/dq134mwecs",
+   "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10597897/md10597897-350x350.jpg",
+   "price": 477000,
    "cat": "제습기",
    "tags": [
     "닷컴ONLY"
    ],
-   "model": "DQ154MWGAS.AKOR",
+   "model": "DQ134MWECS.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2734,7 +2747,7 @@
    "name": "LG 휘센 오브제컬렉션 제습기",
    "url": "https://www.lge.co.kr/dehumidifiers/dq205pega-akor",
    "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10544829/md10544829-350x350.jpg",
-   "price": 749000,
+   "price": 538000,
    "cat": "제습기",
    "tags": [
     "닷컴ONLY"
@@ -2745,9 +2758,22 @@
   },
   {
    "name": "LG 휘센 오브제컬렉션 제습기 + 건조케이스",
+   "url": "https://www.lge.co.kr/dehumidifiers/dq154mwgas",
+   "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10597895/md10597895-350x350.jpg",
+   "price": 560000,
+   "cat": "제습기",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "DQ154MWGAS.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
+   "name": "LG 휘센 오브제컬렉션 제습기 + 건조케이스",
    "url": "https://www.lge.co.kr/dehumidifiers/dq205pegas",
    "img": "https://www.lge.co.kr/kr/images/dehumidifiers/md10586836/md10586836-350x350.jpg",
-   "price": 848000,
+   "price": 638000,
    "cat": "제습기",
    "tags": [
     "닷컴ONLY"
@@ -2760,7 +2786,7 @@
    "name": "LG 코드제로 오브제컬렉션 A9",
    "url": "https://www.lge.co.kr/vacuum-cleaners/ax948bhe-bkor1",
    "img": "https://www.lge.co.kr/kr/images/vacuum-cleaners/md10756828/md10756828-350x350.jpg",
-   "price": 1030000,
+   "price": 970000,
    "cat": "청소기",
    "tags": [
     "닷컴ONLY"
