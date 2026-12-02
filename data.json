@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01 16:24",
+ "updated": "2026-12-02 14:08",
  "status": {
   "errors": [],
   "timedeal": 0,
   "debug": {
    "count": "수집 214",
-   "pages": "p1:목록100/신규100 p2:목록100/신규97 p3:목록100/신규17 p4:목록100/신규0 p5:목록100/신규0 p6:목록100/신규0",
+   "pages": "p1:목록100/신규100 p2:목록100/신규98 p3:목록100/신규16 p4:목록100/신규0 p5:목록100/신규0 p6:목록100/신규0",
    "info": "totalCount=781,linkUrl=None,serviceLinkUrl=None,menuType=None,isB2BProduct=False",
-   "total_api": "{\"timestamp\":\"2026-12-01T16:23:53.3526132\",\"status\":200,\"message\":\"OK\",\"data\":{\"totalCount\":781}}",
-   "fail_sample": "{\"modelId\": \"MD10499828\", \"sku\": \"16ZD90SU-G.AXF6K\", \"salesModelCode\": \"16ZD90SU-G\", \"salesSuffixCode\": \"AXF6K\", \"modelStatusCode\": \"NOT_FOR_SALE\", \"modelGubun\": \"1\", \"modelDisplayName\": \"LG 그램\", \"modelName\": \"16ZD90SU-GXF6K\", \"defaultCategoryId\": \"CT50000046\", \"defaultCategoryName\": \"노트북\", \"superCategoryId\": \"CT50000045\", \"categoryId\": \"CT50000046\", \"subCategoryId\": \"CT50000050\", \"superCategoryName\": \"PC/모니터\", \"categoryName\": \"노트북\", \"subCategoryName\": \"그램\", \"imageAlt\": null, \"noImageUrl\": \"/lg5-common/images/icons/noimage.svg\", \"largeImage\": null, \"mediumImageAddr\": \"/kr/images/notebook/md10499828/md10499828-350x350.jpg\", \"smallImageAddr\": \"/kr/images/notebook/md10499828/md10499828-280x280.jpg\", \"pointFlag\": \"N\", \"optGrpId\": null, \"modelUrlPath\": \"/notebook/16zd90su-gxf6k\", \"lgecomOnlyFla"
+   "total_api": "{\"timestamp\":\"2026-12-02T14:08:14.8786691\",\"status\":200,\"message\":\"OK\",\"data\":{\"totalCount\":781}}",
+   "fail_sample": "{\"modelId\": \"MD10499827\", \"sku\": \"16Z90SU-G.ARF6K\", \"salesModelCode\": \"16Z90SU-G\", \"salesSuffixCode\": \"ARF6K\", \"modelStatusCode\": \"NOT_FOR_SALE\", \"modelGubun\": \"1\", \"modelDisplayName\": \"LG 그램\", \"modelName\": \"16Z90SU-GRF6K\", \"defaultCategoryId\": \"CT50000046\", \"defaultCategoryName\": \"노트북\", \"superCategoryId\": \"CT50000045\", \"categoryId\": \"CT50000046\", \"subCategoryId\": \"CT50000050\", \"superCategoryName\": \"PC/모니터\", \"categoryName\": \"노트북\", \"subCategoryName\": \"그램\", \"imageAlt\": null, \"noImageUrl\": \"/lg5-common/images/icons/noimage.svg\", \"largeImage\": null, \"mediumImageAddr\": \"/kr/images/notebook/md10499827/md10499827-350x350.jpg\", \"smallImageAddr\": \"/kr/images/notebook/md10499827/md10499827-280x280.jpg\", \"pointFlag\": \"N\", \"optGrpId\": null, \"modelUrlPath\": \"/notebook/16z90su-grf6k\", \"lgecomOnlyFlag\": "
   },
   "only": 214
  },
@@ -430,6 +430,19 @@
    "subn": 0
   },
   {
+   "name": "광파오븐/전자레인지",
+   "url": "https://www.lge.co.kr/microwaves-and-ovens/mw30edn",
+   "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10817828/md10817828-350x350.jpg",
+   "price": 151000,
+   "cat": "광파오븐/전자레인지",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "MW30EDN.CKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
    "name": "LG 디오스 오브제컬렉션 전자레인지",
    "url": "https://www.lge.co.kr/microwaves-and-ovens/mw23fdi",
    "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10494830/md10494830-350x350.jpg",
@@ -456,19 +469,6 @@
    "subn": 0
   },
   {
-   "name": "광파오븐/전자레인지",
-   "url": "https://www.lge.co.kr/microwaves-and-ovens/mw30edn",
-   "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10817828/md10817828-350x350.jpg",
-   "price": 169000,
-   "cat": "광파오븐/전자레인지",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "MW30EDN.CKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
    "name": "LG 디오스 오브제컬렉션 광파오븐",
    "url": "https://www.lge.co.kr/microwaves-and-ovens/mlj28ern",
    "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10615852/md10615852-350x350.jpg",
@@ -485,7 +485,7 @@
    "name": "LG 디오스 오브제컬렉션 광파오븐",
    "url": "https://www.lge.co.kr/microwaves-and-ovens/mlj39ew",
    "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md08980867/md08980867-350x350.jpg",
-   "price": 450000,
+   "price": 399000,
    "cat": "광파오븐/전자레인지",
    "tags": [
     "닷컴ONLY"
@@ -498,7 +498,7 @@
    "name": "LG 디오스 오브제컬렉션 광파오븐",
    "url": "https://www.lge.co.kr/microwaves-and-ovens/mlj39hw",
    "img": "https://www.lge.co.kr/kr/images/microwaves-and-ovens/md10736836/md10736836-350x350.jpg",
-   "price": 595000,
+   "price": 489000,
    "cat": "광파오븐/전자레인지",
    "tags": [
     "닷컴ONLY"
@@ -2292,7 +2292,7 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/12인용)",
    "url": "https://www.lge.co.kr/dishwashers/due1bgl1e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10492846/md10492846-350x350.jpg",
-   "price": 910000,
+   "price": 810000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
@@ -2305,7 +2305,7 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/12인용)",
    "url": "https://www.lge.co.kr/dishwashers/due4bgl1e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10804836/md10804836-350x350.jpg",
-   "price": 930000,
+   "price": 950000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
@@ -2318,7 +2318,7 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
    "url": "https://www.lge.co.kr/dishwashers/due6bgl2e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10492836/md10492836-350x350.jpg",
-   "price": 1380000,
+   "price": 1420000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
@@ -2331,7 +2331,7 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
    "url": "https://www.lge.co.kr/dishwashers/due6ewl2e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10539831/md10539831-350x350.jpg",
-   "price": 1380000,
+   "price": 1420000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
@@ -2344,7 +2344,7 @@
    "name": "LG 디오스 오브제컬렉션 식기세척기 (빌트인/14인용)",
    "url": "https://www.lge.co.kr/dishwashers/due6pfl3e",
    "img": "https://www.lge.co.kr/kr/images/dishwashers/md10492837/md10492837-350x350.jpg",
-   "price": 1525000,
+   "price": 1430000,
    "cat": "식기세척기",
    "tags": [
     "닷컴ONLY"
@@ -2445,15 +2445,15 @@
    "subn": 0
   },
   {
-   "name": "LG 휘센 AI 오브제컬렉션 뷰I 에어컨 2in1 (3시리즈)<sup>매립배관형</sup>",
-   "url": "https://www.lge.co.kr/air-conditioners/fq17gv3en2m",
-   "img": "https://www.lge.co.kr/kr/images/air-conditioners/md10825854/md10825854-350x350.jpg",
+   "name": "LG 휘센 AI 오브제컬렉션 뷰I 에어컨 2in1 (3시리즈)",
+   "url": "https://www.lge.co.kr/air-conditioners/fq17gv3en2",
+   "img": "https://www.lge.co.kr/kr/images/air-conditioners/md10825846/md10825846-350x350.jpg",
    "price": 3740000,
    "cat": "에어컨",
    "tags": [
     "닷컴ONLY"
    ],
-   "model": "FQ17GV3EN2M.AKOR",
+   "model": "FQ17GV3EN2.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2500,7 +2500,7 @@
    "name": "LG 디오스 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bei3hsble",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10666826/md10666826-350x350.jpg",
-   "price": 750000,
+   "price": 699000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
@@ -2513,7 +2513,7 @@
    "name": "LG 디오스 오브제컬렉션 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bei3hkhle",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10807826/md10807826-350x350.jpg",
-   "price": 901000,
+   "price": 809000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
@@ -2536,6 +2536,19 @@
    "subn": 0
   },
   {
+   "name": "LG 디오스 오브제컬렉션 인덕션",
+   "url": "https://www.lge.co.kr/electric-ranges/bei3anbloe",
+   "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10525832/md10525832-350x350.jpg",
+   "price": 1109000,
+   "cat": "전기레인지",
+   "tags": [
+    "닷컴ONLY"
+   ],
+   "model": "BEI3ANBLOE.AKOR",
+   "sub": "",
+   "subn": 0
+  },
+  {
    "name": "LG 디오스 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bei3asmloe",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10596844/md10596844-350x350.jpg",
@@ -2545,19 +2558,6 @@
     "닷컴ONLY"
    ],
    "model": "BEI3ASMLOE.AKOR",
-   "sub": "",
-   "subn": 0
-  },
-  {
-   "name": "LG 디오스 오브제컬렉션 인덕션",
-   "url": "https://www.lge.co.kr/electric-ranges/bei3anbloe",
-   "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10525832/md10525832-350x350.jpg",
-   "price": 1200000,
-   "cat": "전기레인지",
-   "tags": [
-    "닷컴ONLY"
-   ],
-   "model": "BEI3ANBLOE.AKOR",
    "sub": "",
    "subn": 0
   },
@@ -2591,7 +2591,7 @@
    "name": "LG 디오스 인덕션",
    "url": "https://www.lge.co.kr/electric-ranges/bef3asmloe",
    "img": "https://www.lge.co.kr/kr/images/electric-ranges/md10596843/md10596843-350x350.jpg",
-   "price": 1538000,
+   "price": 1299000,
    "cat": "전기레인지",
    "tags": [
     "닷컴ONLY"
